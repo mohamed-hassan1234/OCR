@@ -1,0 +1,10 @@
+MongoDB connected: 127.0.0.1
+Server running on port 5000
+[0mGET /api/health [32m200[0m 6.783 ms - 66[0m
+[0mPOST /api/auth/admin/login [32m200[0m 251.889 ms - 439[0m
+[0mPOST /api/auth/register [32m201[0m 238.600 ms - 264[0m
+[0mPOST /api/exam-paper/capture [32m201[0m 22.089 ms - 5701[0m
+[0mPOST /api/exam-paper/process [32m200[0m 54.491 ms - 10553[0m
+[0mPOST /api/auth/student/login [32m200[0m 179.659 ms - 439[0m
+[0mGET /api/results/my-results [32m200[0m 45.361 ms - 2159[0m
+[0mGET /api/results/69e48321f77810ee4029169f [32m200[0m 49.785 ms - 2304[0m
